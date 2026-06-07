@@ -1,0 +1,178 @@
+// 重置样式
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', '微软雅黑', Arial, sans-serif;
+  font-size: 14px;
+  color: $text-primary;
+  background-color: $bg-color-page;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// 滚动条样式
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c0c4cc;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #909399;
+}
+
+// 链接样式
+a {
+  color: $primary-color;
+  text-decoration: none;
+
+  &:hover {
+    color: lighten($primary-color, 10%);
+  }
+}
+
+// 通用类
+.clearfix {
+  &::after {
+    content: '';
+    display: table;
+    clear: both;
+  }
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.text-primary {
+  color: $primary-color;
+}
+
+.text-success {
+  color: $success-color;
+}
+
+.text-warning {
+  color: $warning-color;
+}
+
+.text-danger {
+  color: $danger-color;
+}
+
+.text-info {
+  color: $info-color;
+}
+
+// 间距类
+.mt-10 { margin-top: 10px; }
+.mt-20 { margin-top: 20px; }
+.mb-10 { margin-bottom: 10px; }
+.mb-20 { margin-bottom: 20px; }
+.ml-10 { margin-left: 10px; }
+.ml-20 { margin-left: 20px; }
+.mr-10 { margin-right: 10px; }
+.mr-20 { margin-right: 20px; }
+
+.pt-10 { padding-top: 10px; }
+.pt-20 { padding-top: 20px; }
+.pb-10 { padding-bottom: 10px; }
+.pb-20 { padding-bottom: 20px; }
+.pl-10 { padding-left: 10px; }
+.pl-20 { padding-left: 20px; }
+.pr-10 { padding-right: 10px; }
+.pr-20 { padding-right: 20px; }
+
+// 卡片样式
+.page-card {
+  background: $bg-color;
+  border-radius: $border-radius-base;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: $box-shadow-light;
+}
+
+// 搜索表单样式
+.search-form {
+  margin-bottom: 20px;
+  padding: 20px;
+  background: $bg-color;
+  border-radius: $border-radius-base;
+  
+  .el-form-item {
+    margin-bottom: 0;
+    margin-right: 16px;
+  }
+  
+  .el-form-item__label {
+    padding-right: 8px;
+  }
+  
+  .el-select {
+    width: 150px;
+  }
+  
+  .el-input {
+    width: 180px;
+  }
+}
+
+// 表单布局优化 - 仅对对话框内的表单生效
+.el-dialog {
+  .el-form {
+    // 调整label的padding，使左右留白更均匀
+    // el-dialog默认padding: 16px，input靠右
+    // label需要减少右边距来平衡视觉效果
+    .el-form-item__label {
+      padding-right: 8px;
+      text-align: right;
+    }
+    
+    .el-input, .el-select, .el-textarea {
+      width: 100%;
+    }
+  }
+  
+  // 调整对话框内表单的整体布局
+  .el-dialog__body {
+    padding: 16px 20px;
+  }
+}
+
+// 表格操作按钮
+.table-operations {
+  margin-bottom: 15px;
+}
+
+// 表格样式 - 横向充满屏幕
+.el-table {
+  width: 100%;
+}
+
+// 分页样式
+.pagination-container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+}
